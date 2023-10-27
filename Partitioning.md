@@ -1,3 +1,6 @@
+
+![image](https://github.com/Sitolam/hyprdots/assets/79202140/2abdcfb9-2bb2-44c7-8509-05c1aeb0febd)
+
 # --// Hyprdots guided partitioning //--
 
 ### Partitioning
