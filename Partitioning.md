@@ -1,5 +1,7 @@
+<p align="center">
+  <img width="100" src="https://raw.githubusercontent.com/prasanthrangan/hyprdots/main/Source/assets/hyprdots_logo.png">
+</p>\
 
-![image](https://github.com/Sitolam/hyprdots/assets/79202140/2abdcfb9-2bb2-44c7-8509-05c1aeb0febd)
 
 # --// Hyprdots guided partitioning //--
 
